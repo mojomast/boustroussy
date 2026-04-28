@@ -1,0 +1,23 @@
+# Rust build output
+/target/
+
+# Local/generated route files
+*.route.txt
+*.report.json
+sample.json
+kitchen.json
+
+# Editor and OS noise
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+.tmp/
+tmp/
+
+# Keep Cargo.lock for reproducible CLI builds
